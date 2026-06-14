@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menggali Prinsip Transparansi dalam Dropshipping dan Affiliate Marketing</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+        
+        /* Navigation Bar */
+        .navbar {
+            background-color: #0d233a;
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        .navbar a, .dropdown .dropbtn {
+            display: inline-block;
+            color: #e2b659;
+            text-align: center;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: 0.3s;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-family: inherit;
+        }
+
+        .navbar a:hover, .dropdown:hover .dropbtn {
+            background-color: #163656;
+            color: #ffffff;
+        }
+
+        /* Dropdown Menu */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 280px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 0 0 4px 4px;
+        }
+
+        .dropdown-content a {
+            color: #333333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+            font-weight: normal;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        /* Sub-header inside dropdown for grouping */
+        .dropdown-content .menu-header {
+            background-color: #f4f6f9;
+            color: #0d233a;
+            padding: 8px 16px;
+            font-weight: bold;
+            font-size: 12px;
+            border-bottom: 1px solid #ddd;
+            letter-spacing: 0.5px;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f4f6f9;
+            color: #0d233a;
+            font-weight: bold;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* Content Area (Iframe) */
+        .content-container {
+            flex: 1;
+            width: 100%;
+            border: none;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <a href="cover.html" target="content-frame">Home</a>
+        
+        <!-- KELOMPOK MENU 1: SERI HTML TERDAHULU (Materi E-Book) -->
+        <div class="dropdown">
+            <button class="dropbtn">Isi Materi E-Book ▾</button>
+            <div class="dropdown-content">
+                <a href="kata-pengantar.html" target="content-frame">Kata Pengantar</a>
+                
+                <div class="menu-header">BAB 1: PENGERTIAN & URGENSI</div>
+                <a href="bab1.html#pengertian" target="content-frame">1. Pengertian Jual Beli</a>
+                <a href="bab1.html#terminologi" target="content-frame">2. Terminologi & Keutamaan Pedagang</a>
+                
+                <div class="menu-header">BAB 2: PRINSIP POKOK</div>
+                <a href="bab2.html#larangan-kepemilikan" target="content-frame">1. Larangan Jual Barang Belum Dimiliki</a>
+                <a href="bab2.html#kejujuran-transparansi" target="content-frame">2. Prinsip Kejujuran & Transparansi</a>
+                
+                <div class="menu-header">BAB 3: LARANGAN & ANJURAN</div>
+                <a href="bab3.html#gharar" target="content-frame">1. Larangan Jual Beli Mengandung Gharar</a>
+                <a href="bab3.html#monopoli" target="content-frame">2. Larangan Monopoli & Timbunan</a>
+                <a href="bab3.html#kebajikan" target="content-frame">3. Anjuran Amal Kebajikan</a>
+                
+                <div class="menu-header">PELENGKAP</div>
+                <a href="daftar-pustaka.html" target="content-frame">Daftar Pustaka</a>
+            </div>
+        </div>
+
+        <!-- KELOMPOK MENU 2: REVIEW WEBSITE (5 PDF) -->
+        <div class="dropdown">
+            <button class="dropbtn">Review Website ▾</button>
+            <div class="dropdown-content">
+                <a href="review1.pdf" target="content-frame">Review Website 1 (PDF)</a>
+                <a href="review2.pdf" target="content-frame">Review Website 2 (PDF)</a>
+                <a href="review3.pdf" target="content-frame">Review Website 3 (PDF)</a>
+                <a href="review4.pdf" target="content-frame">Review Website 4 (PDF)</a>
+                <a href="review5.pdf" target="content-frame">Review Website 5 (PDF)</a>
+            </div>
+        </div>
+
+        <a href="tentang-penulis.html" target="content-frame">Tentang Penulis</a>
+    </div>
+
+    <div class="content-container">
+        <iframe src="cover.html" name="content-frame"></iframe>
+    </div>
+
+</body>
+</html>
